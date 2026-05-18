@@ -1,0 +1,6 @@
+name: meu pipeline CI
+on:
+push:
+bramches:
+- main
+jobs: 
